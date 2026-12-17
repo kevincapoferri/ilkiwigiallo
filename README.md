@@ -1,18 +1,33 @@
-<h3>Hey there! 👋​</h3>
+# Hi, I'm Kevin 👋
 
-My name is **Kevin** and I'm a full-time developer and part-time university student at the [University of Camerino](https://www.unicam.it).
+I'm a Software Developer with professional experience in business applications, cross-platform software and web development.
 
-My goal? &nbsp; Writing clean, **efficient**, and **maintainable** code. 
+I'm currently a full-time Computer Science student (L-31) at the University of Camerino, continuing to develop my technical knowledge and strengthen my software engineering foundations.
 
-I am also interested in **cybersecurity**, although I am still a beginner.
+### 💻 Areas of Interest
 
-I used *Windows* for many years, but now I've switched to *MacOS* at work and *Linux* at home.
+- Software Development
+- Full Stack & Web Development
+- Business Applications
+- API Integration
+- Application Optimization and Maintainability
 
-I'm constantly looking for new solutions and approaches to programming!
+### 🛠️ Technologies & Tools
 
------
+**Languages & Web Technologies**
 
-Fun facts:
-- I love functional and stylish desks
-- Aspiring audiophile
-- Car enthusiast
+`4D` `JavaScript` `HTML5` `CSS3` `Bootstrap` `PHP` `Java` `C` `C++`
+
+**Tools & Other Technologies**
+
+`Git` `GitHub` `Docker` `SQL` `APIs`
+
+### 🌐 Portfolio
+
+Take a look at my personal portfolio:
+
+[kevincapoferri.vercel.app](https://kevincapoferri.vercel.app)
+
+---
+
+*Always learning, building and improving.*
