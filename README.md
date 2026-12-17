@@ -22,12 +22,6 @@ I'm currently a full-time Computer Science student (L-31) at the University of C
 
 `Git` `GitHub` `Docker` `SQL` `APIs`
 
-### 🌐 Portfolio
-
-Take a look at my personal portfolio:
-
-[kevincapoferri.vercel.app](https://kevincapoferri.vercel.app)
-
 ---
 
 *Always learning, building and improving.*
